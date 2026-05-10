@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">Local Places</string>
+    <string name="main_title">Places Near Me</string>
+    <string name="main_subtitle">Tap a place to edit its details</string>
+    <string name="detail_title">Edit Location Details</string>
+
+    <string name="name_label">Location name</string>
+    <string name="place_label">City, State, Country</string>
+    <string name="date_label">Last visit date</string>
+    <string name="rating_label">Rating</string>
+    <string name="favourite">Favourite place</string>
+    <string name="back">Back</string>
+
+    <string name="image_description">Location image</string>
+    <string name="updated_message">%1$s was updated</string>
+    <string name="required_error">Required fields must not be empty</string>
+    <string name="date_error">Date must be in dd/mm/yyyy format</string>
+</resources>

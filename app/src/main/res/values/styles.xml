@@ -1,0 +1,46 @@
+<resources>
+
+    <style name="Theme.LocalPlaces" parent="Theme.MaterialComponents.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowBackground">#F5F1E8</item>
+
+        <item name="colorPrimary">#006D6F</item>
+        <item name="colorPrimaryVariant">#004F51</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSecondary">#007A78</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <item name="android:statusBarColor">#F5F1E8</item>
+        <item name="android:navigationBarColor">#F5F1E8</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="TitleTextStyle">
+        <item name="android:textSize">22sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#182226</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingBottom">2dp</item>
+    </style>
+
+    <style name="SubtitleTextStyle">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">#697275</item>
+        <item name="android:paddingBottom">12dp</item>
+    </style>
+
+    <style name="LocationNameStyle">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">#1E2A2D</item>
+        <item name="android:paddingTop">6dp</item>
+    </style>
+
+    <style name="SmallInfoStyle">
+        <item name="android:textSize">13sp</item>
+        <item name="android:textColor">#606B70</item>
+        <item name="android:paddingTop">4dp</item>
+    </style>
+
+</resources>
